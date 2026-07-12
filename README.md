@@ -1,2 +1,2 @@
-# github-action
+# github-actions
 githu-action-experiment
